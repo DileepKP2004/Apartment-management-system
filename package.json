@@ -1,0 +1,26 @@
+{
+  "name": "apartment-management-system",
+  "version": "1.0.0",
+  "description": "Full-stack apartment management system with role-based access",
+  "main": "server.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "nodemon server.js",
+    "client": "cd client && npm start",
+    "build": "cd client && npm run build",
+    "install-all": "npm install && cd client && npm install"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mysql2": "^3.6.0",
+    "cors": "^2.8.5",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "dotenv": "^16.3.1",
+    "concurrently": "^8.2.0",
+    "nodemon": "^3.0.1"
+  },
+  "keywords": ["apartment", "management", "mysql", "react", "nodejs"],
+  "author": "Apartment Management System",
+  "license": "ISC"
+}
